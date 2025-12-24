@@ -6,9 +6,15 @@ This repository contains a Dockerfile for deploying n8n on Coolify.
 
 - Based on official n8n Docker image
 - Production-ready configuration
+- Optimized for 4GB RAM memory allocation
 - Health checks enabled
 - Data persistence with volumes
 - Optimized for Coolify deployment
+
+## System Requirements
+
+- **RAM**: 4GB minimum (configured in the Dockerfile)
+- **Storage**: Recommended 10GB+ for workflows and execution data
 
 ## Deployment on Coolify
 
